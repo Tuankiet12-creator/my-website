@@ -1,0 +1,52 @@
+/* This makes sure our game board is a grid */
+#game-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 350px;
+    margin-top: 20px;
+}
+
+/* The look of the card when it is hidden */
+.card {
+    width: 80px;
+    height: 80px;
+    background-color: #3498db; /* Blue color */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    user-select: none; /* Prevents selecting the '?' text */
+}
+
+/* The look of the card when it is flipped (clicked) */
+.card.flipped {
+    background-color: #2ecc71; /* Green color when flipped */
+}
+
+
+/* Add this to the top of your style.css */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* This centers everything horizontally */
+    justify-content: center; /* This centers everything vertically */
+    min-height: 100vh; /* This makes the page the full height of the screen */
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* Update your existing #game-container to look like this */
+#game-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 350px;
+    justify-content: center; /* This helps center the cards inside the container */
+}
+
+/* The rest of your .card and .card.flipped code stays the same */
